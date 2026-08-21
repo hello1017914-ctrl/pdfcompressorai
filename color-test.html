@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color Test - PDF Compressor</title>
+    <style>
+        /* Simplified version of the fixed CSS */
+        :root {
+            --color-primary-light: #171717;
+            --color-on-primary-light: #ffffff;
+            --color-ink-light: #171717;
+            --color-body-light: #333333;
+            --color-link-light: #0070f3;
+            --color-primary-dark: #ffffff;
+            --color-on-primary-dark: #171717;
+            --color-ink-dark: #ffffff;
+            --color-body-dark: #cccccc;
+            --color-link-dark: #3b82f6;
+        }
+
+        .light-mode {
+            --color-primary: var(--color-primary-light);
+            --color-on-primary: var(--color-on-primary-light);
+            --color-ink: var(--color-ink-light);
+            --color-body: var(--color-body-light);
+            --color-link: var(--color-link-light);
+            background: white;
+            color: var(--color-ink);
+            padding: 20px;
+        }
+
+        .dark-mode {
+            --color-primary: var(--color-primary-dark);
+            --color-on-primary: var(--color-on-primary-dark);
+            --color-ink: var(--color-ink-dark);
+            --color-body: var(--color-body-dark);
+            --color-link: var(--color-link-dark);
+            background: #0a0a0a;
+            color: var(--color-ink);
+            padding: 20px;
+        }
+
+        .text-primary { color: var(--color-primary); }
+        .text-ink { color: var(--color-ink); }
+        .text-body { color: var(--color-body); }
+        .text-link { color: var(--color-link); }
+        .bg-primary { background: var(--color-primary); color: var(--color-on-primary); padding: 10px; margin: 5px 0; }
+
+        .test-box {
+            border: 1px solid #ccc;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+    <div class="test-box light-mode">
+        <h2>Light Mode Test</h2>
+        <p class="text-ink">Compressor Ai (text-ink) - Should be dark</p>
+        <p class="text-primary">100%, 0, $0 (text-primary) - Should be dark</p>
+        <p class="text-body">Body text (text-body) - Should be medium gray</p>
+        <p class="text-link">contact@onlinepdfcompress.com (text-link) - Should be blue</p>
+        <div class="bg-primary">Primary background with on-primary text</div>
+    </div>
+
+    <div class="test-box dark-mode">
+        <h2>Dark Mode Test</h2>
+        <p class="text-ink">Compressor Ai (text-ink) - Should be white</p>
+        <p class="text-primary">100%, 0, $0 (text-primary) - Should be white</p>
+        <p class="text-body">Body text (text-body) - Should be light gray</p>
+        <p class="text-link">contact@onlinepdfcompress.com (text-link) - Should be blue</p>
+        <div class="bg-primary">Primary background with on-primary text</div>
+    </div>
+</body>
+</html>
